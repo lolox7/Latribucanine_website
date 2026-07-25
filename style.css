@@ -474,9 +474,25 @@ section.visible {
    ========================================================================== */
 
 .edc-porte {
-  background: linear-gradient(160deg, var(--bg-dark), var(--bg-dark-2));
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 80px var(--container-padding);
+  box-sizing: border-box;
   color: var(--text-light);
-  border-radius: 0;
+  background: linear-gradient(160deg, var(--bg-dark), var(--bg-dark-2));
+}
+
+.edc-porte-inner {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.section-title--light {
+  color: var(--text-light);
 }
 
 .edc-porte .prix {
@@ -500,6 +516,10 @@ section.visible {
 
 .edc-porte .contact-meta a {
   color: rgba(255, 255, 255, 0.8);
+}
+
+@media (max-width: 600px) {
+  .edc-porte { padding: 56px 18px; }
 }
 
 /* ==========================================================================
