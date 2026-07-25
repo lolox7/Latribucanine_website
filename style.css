@@ -217,6 +217,25 @@ section.visible {
   text-align: left;
 }
 
+/* CTA générique : bouton + téléphone en secondaire, réutilisé partout */
+.cta-row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 1.5rem;
+}
+
+.contact-meta {
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.contact-meta a {
+  color: inherit;
+  text-decoration: underline;
+}
+
 /* ==========================================================================
    HERO
    ========================================================================== */
