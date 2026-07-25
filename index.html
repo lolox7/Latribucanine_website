@@ -1,21 +1,33 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="fr">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Vous voulez de l'aide pour éduquer votre chien ou résoudre ses troubles de comportement. La Tribu Canine vous accompagne pour résoudre vos problèmes.">
+    <meta name="description" content="Comportementaliste canin à Chambéry (73) : un accompagnement sur mesure, pas une simple séance. Étude de comportement à domicile, 70 €.">
     <link rel="icon" href="/Images/ltcfavicon.ico" type="image/vnd.microsoft.icon">
     <link rel="stylesheet" href="./style.css">
     <link href="https://fonts.googleapis.com/css2?family=Lugrasimo&display=swap" rel="stylesheet">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
     <title>Accueil - La Tribu Canine - Educateur comportementaliste canin</title>
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17661307835"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+
+        gtag('config', 'AW-17661307835');
+    </script>
 </head>
 
 <!-- PAGE D'ACCUEIL - LA TRIBU CANINE -->
 <body>
     <header>
         <a href="index.html">
-            <img id="Logo" src="/Images/LOGO tribu canine.png" alt="Logo Tribu Canine" > <br>
+            <picture>
+                <source srcset="/Images/logo.webp" type="image/webp">
+                <img id="Logo" src="/Images/LOGO tribu canine.png" alt="Logo Tribu Canine">
+            </picture> <br>
         </a>
         <nav class="navbar">
             <input type="checkbox" id="menu-toggle">
@@ -34,168 +46,180 @@
 
     <!-- CORPS DE PAGE -->
     <main>
-        <!-- HERO -->
-        <section class="hero" style="background-image:url('/assets/hero-chien.jpg');">
+        <!-- BLOC 1 — HERO : LA PROMESSE -->
+        <section class="hero">
             <div class="hero-inner">
-                <h1>La Tribu Canine</h1>
-                <h2>Educateur Comportementaliste Canin à Chambéry (73)</h2> <br>
-                <p class="lead">        
-                    Spécialiste de l'éducation canine et des troubles graves du comportement. <br>
-                    Toutes les races, tous les âges (de 2 mois à 10 ans et plus), tous les problèmes.<br>
-                    Méthodes positives<br><br>
-                    Vous avez déjà vu un ou plusieurs éducateurs pour votre chien et vous n'avez pas obtenu les résultats escomptés ?<br><br>
-                    <b>NE RESTEZ PAS SUR UN <strong>ÉCHEC !</strong></b> <br>
-                    La Tribu Canine vous apporte les solutions !<br>
+                <h1>Des séances, on en trouve partout. Une transformation, non.</h1>
+                <p class="lead">
+                    Un accompagnement sur mesure, votre engagement, une transformation pérenne.
+                    Comportementaliste canin à Chambéry.
                 </p>
-            <p class="contact-meta">Séances à domicile ou en extérieur • Chambéry, Aix-les-Bains & environs</p>
-        </section>
-
-
-        <!-- COURS CANIN EN SAVOIE -->
-        <section class="section-cours-savoie">
-            <h2>Cours canins en Savoie (73)</h2>
-            <article id="contenu-cours">
-                <ul>
-                    <li>
-                        <strong>Éducation canine adaptée à chaque chien</strong><br>
-                        <p>Avec l'apprentissage des bases essentielles : assis, couché, pas bougé, rappel, stop, marche en laisse.</p>
-                    </li>
-                    <li>
-                        <strong>Spécialiste des troubles du comportement</strong><br>
-                        <p>Agressivité, peur, anxiété, destruction, malpropreté, fugue… Chaque problème a une solution.</p>
-                    </li>
-                    <li>
-                        <strong>Méthodes semi-positives adaptées à chaque chien</strong><br>
-                        <p>Peu importe la race ou la difficulté rencontrée, un accompagnement sur mesure est possible.</p>
-                    </li>
-                    <li>
-                        <strong>Des séances adaptées à votre quotidien</strong><br>
-                        <p>À domicile ou en extérieur, en fonction des besoins spécifiques de votre chien.</p>
-                    </li>
-                    <li>
-                        <strong>Un suivi personnalisé</strong><br>
-                        <p>Cours individuels, cours collectifs et balades éducatives pour renforcer l'apprentissage dans des situations réelles.</p>
-                    </li>                    
-                </ul>
-                <p>Éducation canine adaptée à chaque chien, quel que soit son âge, sa race ou ses difficultés.</p>
-                <a class="btn btn--primary" href="tel:0612210744">Appelez-moi : 06 12 21 07 44</a>
-                <br>
-            </article>
-        </section>
-        <!-- TEMOIGNAGES -->
-
-        <!-- NOS SERVICES -->
-        <section class="section-services">
-            <h2>Nos services</h2>
-            <div class="services-container">
-                <!-- Service Chien -->
-                <div class="service-card">
-                    <img src="/Images/education_chien.jpg" alt="Éducation du chien" class="service-icon">
-                    <h3>Éducation du chien</h3>
-                    <p>
-                    Votre chien ne vous obéit pas ! Il tire en laisse et ne revient pas au rappel ! Vos balades sont désagréables !<br><br>
-                    À la maison, il n'en fait qu'à sa tête. Il est intenable ! Il est très têtu !<br><br>
-                    Vous souhaitez apprendre à gérer votre chien en toutes circonstances ?<br><br>
-                    L'éducation du chien est faite pour vous !!
-                    </p>
-                    <a class="btn-service" href="tel:0612210744">Appelez-moi : 06 12 21 07 44</a>
-                    <a class="btn-service" href="educateur-canin-chambery.html">En savoir plus</a>
-                </div>  
-
-                <!-- Service Chiot -->
-                <div class="service-card">
-                    <img src="/Images/education_chiot.jpg" alt="Éducation du chiot" class="service-icon">
-                    <h3>Éducation du chiot</h3>
-                    <p>
-                        Vous venez d'accueillir un chiot et vous souhaitez lui apporter de bonnes bases ?<br><br>
-                        Vous souhaitez lui apprendre à gérer les mordillements, les repas, la solitude, la propreté, les bruits extérieurs et les ordres de base ?<br><br>
-                        L'éducation du chiot est faite pour vous !!
-                    </p>
-                    <a class="btn-service" href="tel:0612210744">Appelez-moi : 06 12 21 07 44</a>
-                    <a class="btn-service" href="educateur-chiot-chambery.html">En savoir plus</a>
+                <div class="cta-row">
+                    <a class="btn btn--primary" href="contact.html">Réserver l'étude de comportement — 70 €</a>
+                    <p class="contact-meta"><a href="tel:0612210744">06 12 21 07 44</a></p>
                 </div>
+                <p class="sous-zone">Séances à domicile ou en extérieur • Chambéry, Aix-les-Bains & environs</p>
+            </div>
+        </section>
 
-                <!-- Service Comportementalisme -->
-                <div class="service-card">
-                    <img src="/Images/comportementalisme_canin.jpg" alt="Comportementalisme canin" class="service-icon">
-                    <h3>Comportementalisme canin</h3>
-                    <p>
-                        Votre chien a un comportement qui vous dépasse ?<br><br>
-                        Il est agressif ou malpropre, craintif, destructeur ou fugueur ? Il saute, vole ou aboie de façon incessante ?<br><br>
-                        La Tribu Canine résout tous les problèmes de comportement même les plus graves et s'adapte à chaque chien et à chaque maître.
-                    </p>
-                    <a class="btn-service" href="tel:0612210744">Appelez-moi : 06 12 21 07 44</a>
-                    <a class="btn-service" href="comportementaliste-canin-chambery.html">En savoir plus</a>
+        <!-- BLOC 2 — LE RETOURNEMENT -->
+        <section class="retournement block block--wide">
+            <h2 class="section-title">Ces comportements ont une cause</h2>
+            <p class="douleur">
+                Il tire en laisse, ignore le rappel, aboie ou grogne. Vos promenades sont une contrainte,
+                vos visites une négociation. À la maison, il ne tient pas en place ou détruit tout dès que
+                vous avez le dos tourné. Ces comportements ont une cause identifiable et une solution.
+            </p>
+            <div class="contraste">
+                <div class="marche">
+                    <h3>Ce que fait le marché</h3>
+                    <p>La plupart des éducateurs vendent des séances à l'unité : vous payez, vous repartez,
+                    vous vous débrouillez entre deux rendez-vous.</p>
+                </div>
+                <div class="ici">
+                    <h3>Mon travail</h3>
+                    <p>Un accompagnement structuré, du diagnostic au résultat. Je ne fais pas à votre place :
+                    je vous apprends à comprendre votre chien et à le gérer en toutes circonstances.</p>
                 </div>
             </div>
         </section>
 
-        <!-- FORMATION / CREDIBILITE -->
-        <section class="section-formation">
-            <h2>Formation & expertise</h2>
-            <p>
-                Nous travaillons avec des méthodes positives mais non permissives
-                et toujours dans le respect du bien-être de l'animal. Chez nous, 
-                pas de colliers étrangleurs, électriques ou de matériels coercitifs.
-                Nous n'avons pas besoin de crier ou de nous énerver. 
-                Notre méthode est basée sur les lois d'apprentissage et les sciences du comportement. 
-                Elles nous permettent d'avoir des résultats spectaculaires très rapidement et qui perdurent dans le temps.
-                Notre but n'est pas de faire à votre place mais de vous
-                apprendre à comprendre votre chien et à le gérer partout,
-                tout le temps et en toutes circonstances, quelle que soit votre problématique. <br>
+        <!-- BLOC 3 — PREUVE : LES RÉSULTATS -->
+        <section class="preuve block block--wide">
+            <h2 class="section-title">5/5 sur Google. Six avis, aucun en dessous.</h2>
+            <div class="avis-container">
+                <div class="avis card">
+                    <blockquote>« …un engagement de 10 séances, et sa disponibilité en dehors des
+                    cours m'a vraiment aidée à ne pas me sentir seule. »</blockquote>
+                    <cite>Kim Brunet</cite>
+                </div>
+                <div class="avis card">
+                    <blockquote>« Il répond au téléphone et aux textos en plus des séances… Le travail
+                    se fait progressivement, avec méthode. »</blockquote>
+                    <cite>Sylvie Derrion</cite>
+                </div>
+                <div class="avis card">
+                    <blockquote>« Il travaille avec des chiens ayant un passé difficile, toujours avec
+                    respect… Ses conseils ont été précieux et efficaces. »</blockquote>
+                    <cite>S E R.</cite>
+                </div>
+            </div>
+            <a class="lien-avis" href="https://www.google.com/search?q=la+tribu+canine+avis" target="_blank" rel="noopener">Voir les avis sur Google →</a>
+        </section>
+
+        <!-- BLOC 4 — LA MÉTHODE -->
+        <section class="methode block block--wide">
+            <h2 class="section-title">Comment j'obtiens ce résultat</h2>
+            <div class="principe">
+                <h3>Comprendre avant de corriger</h3>
+                <p>
+                    Chaque comportement a une cause. Avant de vous indiquer comment l'arrêter, je cherche
+                    pourquoi il apparaît. Un symptôme traité sans son origine a plus de risques de
+                    réapparaître ou de se déplacer ; sa cause comprise, le résultat s'installe durablement.
+                </p>
+            </div>
+            <div class="points">
+                <div>
+                    <h4>Un binôme responsable</h4>
+                    <p>Je ne fais pas à votre place. Je vous apprends à comprendre votre chien et à le
+                    gérer en toutes circonstances.</p>
+                </div>
+                <div>
+                    <h4>Joignable entre les séances</h4>
+                    <p>Entre deux rendez-vous, vous n'êtes pas seul : je reste joignable par téléphone
+                    et message.</p>
+                </div>
+                <div>
+                    <h4>Une condition honnête</h4>
+                    <p>La méthode produit ses résultats quand le plan est appliqué. Je définis la marche
+                    à suivre, vous la tenez au quotidien.</p>
+                </div>
+            </div>
+            <p style="margin-top:1.5rem;">
+                Méthodes non permissives, fondées sur les lois de l'apprentissage, l'éthologie et les
+                sciences du comportement. Formé au sein de La Meute d'Onyx avant mon installation à Chambéry.
             </p>
         </section>
 
+        <!-- BLOC 5 — CAS DÉTAILLÉ -->
+        <section class="cas-detaille block block--wide">
+            <h2 class="section-title">Une transformation racontée</h2>
+            <div class="cas-container">
+                <div class="card">
+                    <h3>Agressivité envers les congénères</h3>
+                    <p><strong>Départ :</strong> un chien qui se jetait sur ses congénères, promenades
+                    devenues impossibles.</p>
+                    <p><strong>Travail :</strong> compréhension de la cause du déclenchement, mise en
+                    place progressive d'un nouveau cadre.</p>
+                    <p class="resultat">Résultat : réglé en 2 séances.</p>
+                </div>
+                <div class="card">
+                    <h3>Aboiement et prédation sur les voitures</h3>
+                    <p><strong>Départ :</strong> une femelle berger croisé qui aboyait sur les voitures
+                    et les poursuivait, bases d'éducation jamais posées.</p>
+                    <p><strong>Travail :</strong> les deux problèmes traités en parallèle de l'éducation
+                    de base.</p>
+                    <p class="resultat">Résultat : aboiement au portail réglé en 2 séances.</p>
+                </div>
+            </div>
+        </section>
 
+        <!-- BLOC 6 — L'EDC : LA PORTE -->
+        <section class="edc-porte block block--wide">
+            <h2 class="section-title" style="color:#fff;">Tout commence par une étude de comportement</h2>
+            <p class="prix">70 €</p>
+            <p>
+                L'étude se déroule à votre domicile : j'observe votre chien dans son cadre de vie réel,
+                j'analyse votre situation et vos objectifs. Vous repartez avec un diagnostic clair et un
+                plan adapté. C'est le point de départ de l'accompagnement.
+            </p>
+            <div class="cta-row">
+                <a class="btn btn--primary" href="contact.html">Réserver l'étude de comportement</a>
+                <p class="contact-meta"><a href="tel:0612210744">06 12 21 07 44</a></p>
+            </div>
+        </section>
 
         <!-- ZONE D'ACTIVITE -->
         <section class="section-zone-activite">
-            <h2>Zone d'activité</h2>
-            <div class="zone-container">       
-                <!-- Carte -->
+            <h2 class="section-title">Zone d'activité</h2>
+            <div class="zone-container">
                 <div class="zone-carte">
-                    <img src="/Images/screen_google_maps.png" alt="Carte de la zone d'activité">
+                    <picture>
+                        <source srcset="/Images/screen_google_maps.webp" type="image/webp">
+                        <img src="/Images/screen_google_maps.png" alt="Carte de la zone d'activité" loading="lazy">
+                    </picture>
                 </div>
-                <!-- Texte avec les villes -->
                 <div class="zone-villes">
                     <p>
-                        <strong>Éducation canine</strong> sur Chambéry, Cognin, Barberaz, La Ravoire, Challes-les-Eaux, Barby, Saint-Alban-Leysse, Bassens, La Motte-Servolex, 
-                        Sonnaz, Mery, Voglans, Le Bourget-du-Lac, Viviers-du-Lac, Drumettaz-Clarafond, Tresserve, Aix-les-Bains, Mouxy, 
+                        J'interviens sur Chambéry, Cognin, Barberaz, La Ravoire, Challes-les-Eaux, Barby, Saint-Alban-Leysse, Bassens, La Motte-Servolex,
+                        Sonnaz, Mery, Voglans, Le Bourget-du-Lac, Viviers-du-Lac, Drumettaz-Clarafond, Tresserve, Aix-les-Bains, Mouxy,
                         Bourdeau, Saint-Jean-de-Chevelu, Yenne et communes alentours.
                     </p>
                 </div>
-        
             </div>
         </section>
-        <!-- =======================
-            📌 SECTION FAQ
-            ======================= -->
+
+        <!-- FAQ -->
         <section class="faq-section">
-            <h2>Foire Aux Questions</h2>
+            <h2 class="section-title">Foire Aux Questions</h2>
 
             <!-- Accordéon 1 -->
             <div class="faq-item">
                 <button class="faq-question">Comment fonctionnez-vous ?</button>
                 <div class="faq-answer">
                     <p>
-                        Nous fonctionnons en 5 étapes : <br><br>
+                        Je fonctionne en 3 étapes : <br><br>
 
                         <strong>Étude de comportement</strong><br>
-                        Quels que soient la race, l'âge ou les problématiques que vous rencontrez avec votre chien, il convient dans un premier temps de procéder à une étude de comportement, au coùt de 60 euros, afin d'analyser chaque situation et de comprendre les problématiques que vous rencontrez. La Tribu Canine, éducateur canin, spécialiste du comportement canin, vous établit un devis personnalisé en fonction de vos attentes, des problématiques que vous rencontrez et de votre budget.<br><br>
+                        Quels que soient la race, l'âge ou les problématiques que vous rencontrez avec votre chien, il convient dans un premier temps de procéder à une étude de comportement, au coût de 70 euros, afin d'analyser chaque situation et de comprendre les problématiques que vous rencontrez. Je vous établis ensuite un devis personnalisé en fonction de vos attentes, des problématiques que vous rencontrez et de votre budget.<br><br>
 
                         <strong>Séance Première Patte</strong><br>
-                        Cette séance a pour objectif de vous faire comprendre comment fonctionne votre chien. Nous vous enseignons également comment communiquer avec lui. Tous les aspects du chien et de son langage sont abordés afin de pouvoir vous expliquer toutes les règles de vie à mettre en place, les besoins de votre chien et comment obtenir son obéissance, son respect et tisser une belle relation.<br><br>
+                        Cette séance a pour objectif de vous faire comprendre comment fonctionne votre chien. Je vous enseigne également comment communiquer avec lui. Tous les aspects du chien et de son langage sont abordés afin de pouvoir vous expliquer toutes les règles de vie à mettre en place, les besoins de votre chien et comment obtenir son obéissance, son respect et tisser une belle relation.<br><br>
 
-                        <strong>Séance Individuelle</strong><br>
-                        Pour les cas d'éducation sans troubles du comportement, les cours individuels ont pour but de vous enseigner toutes les méthodes d'éducation pour vous apprendre comment éduquer votre chien et le rendre obéissant avec les 6 ordres de base. Lors de ces cours, nous vous enseignons également en pratique cette fois-ci comment vous permettre de bien communiquer avec votre compagnon.<br><br>
+                        <strong>Séances individuelles</strong><br>
+                        Pour les cas d'éducation sans troubles du comportement, les cours individuels ont pour but de vous enseigner toutes les méthodes d'éducation pour apprendre à éduquer votre chien et le rendre obéissant avec les 6 ordres de base. Lors de ces cours, je vous enseigne également en pratique comment bien communiquer avec votre compagnon.<br><br>
 
-                        Dans les cas de résolution de troubles de comportement, c'est lors des cours individuels que nous mettons en place la thérapie comportementale adaptée à vos problèmes, à vous-même et à votre chien afin d'obtenir très rapidement leurs résolutions.<br><br>
-
-                        <strong>Séance collective</strong><br>
-                        Les cours collectifs ont lieu à Chambéry ou au Bourget-du-Lac le dimanche matin. Ils ont pour but de vous enseigner comment rendre votre chien obéissant en présence de stimuli et également d'autres chiens. C'est lors de ces cours collectifs que vous pouvez mettre en application les enseignements acquis lors des cours individuels. Ils permettent également de vérifier que chaque maître maîtrise son chien et que les chiens sont devenus de « bons citoyens ». Certains moments de ses cours comportent des récréations qui permettent à chaque chien de se socialiser encore un peu plus et de maîtriser les codes canins. Ludiques et dynamiques, les cours collectifs sont aussi un grand moment de plaisir pour les maîtres mais aussi pour leurs chiens. C'est également un extraordinaire moment de partage entre maîtres et entre chiens.<br><br>
-
-                        <strong>Les Balades Collectives</strong><br>
-                        Les balades éducatives sont généralement organisées le samedi matin dans les forets et plaines du bassin chambérien. Elles sont considérées comme le « baccalauréat » ou l' « examen final de fin d'études » pour votre chien. Participer aux balades éducatives, veut dire que votre chien est devenu un « bon citoyen », que son éducation est terminée, et que vous pouvez enfin l'emmener partout avec vous, sans rencontrer le moindre souci. S'il était agressif, ou craintif, s'il ne revenait pas au rappel, s'il tirait en laisse, s'il ne vous écoutait pas, tout cela est alors devenu de l'histoire ancienne. Au-delà de ce point extrêmement important, les balades éducatives sont un formidable moment convivial de partage et de plaisir entre chiens et entre maîtres.
+                        Dans les cas de résolution de troubles de comportement, c'est lors des séances individuelles que je mets en place la thérapie comportementale adaptée à vos problèmes, à vous-même et à votre chien afin d'obtenir leur résolution.
                     </p>
                 </div>
             </div>
@@ -205,7 +229,7 @@
                 <button class="faq-question">Dans quel secteur vous déplacez-vous ?</button>
                 <div class="faq-answer">
                     <p>
-                        Je me déplace dans une zone d'environ 20 km autour de Chambéry dans le 73, soit les Chambéry, Cognin, Barberaz, La Ravoire, Challes-les-Eaux, Barby, Saint-Alban-Leysse, Bassens, La Motte-Servolex, Sonnaz, Mery, Voglans, Le Bourget-du-Lac, Viviers-du-Lac, Drumettaz-Clarafond, Tresserve, Aix-les-Bains, Mouxy, Bourdeau, Saint-Jean-de-Chevelu, Yenne et communes alentours…
+                        Je me déplace dans une zone d'environ 20 km autour de Chambéry dans le 73, soit Chambéry, Cognin, Barberaz, La Ravoire, Challes-les-Eaux, Barby, Saint-Alban-Leysse, Bassens, La Motte-Servolex, Sonnaz, Mery, Voglans, Le Bourget-du-Lac, Viviers-du-Lac, Drumettaz-Clarafond, Tresserve, Aix-les-Bains, Mouxy, Bourdeau, Saint-Jean-de-Chevelu, Yenne et communes alentours…
                     </p>
                 </div>
             </div>
@@ -217,9 +241,9 @@
                     <p>
                         Avant de mettre en place un programme d'éducation ou de rééducation, il est essentiel de comprendre les difficultés que vous rencontrez avec votre chien et les objectifs que vous souhaitez atteindre.<br><br>
 
-                        C'est pourquoi je commence toujours par un bilan comportemental. Cette première rencontre me permet d'observer votre chien dans son environnement, d'analyser ses réactions et d'échanger avec vous sur votre relation et vos attentes. À partir de ces éléments, je vous propose un accompagnement sur mesure avec un plan de travail adapté.<br><br>
+                        C'est pourquoi je commence toujours par une étude de comportement. Cette première rencontre me permet d'observer votre chien dans son environnement, d'analyser ses réactions et d'échanger avec vous sur votre relation et vos attentes. À partir de ces éléments, je vous propose un accompagnement sur mesure avec un plan de travail adapté.<br><br>
 
-                        Le bilan dure environ une heure et est facturé 60 €.
+                        L'étude dure environ une heure et est facturée 70 €.
                     </p>
                 </div>
             </div>
@@ -229,11 +253,11 @@
                 <button class="faq-question">Pourquoi l'intervention d'un éducateur canin est bénéfique ?</button>
                 <div class="faq-answer">
                     <p>
-                        L'éducation canine consiste à apprendre les règles de conduite à un chien dans la vie quotidienne. Elle sert à rendre les chiens civiques, c'est-à-dire à les rendre aptes à vivre en société. En effet, les chiens sont des animaux de meute ayant leurs propres règles de fonctionnement, leur propre langage et leurs propres caractéristiques sociales. Une fois arrivés dans notre société, ils ont besoin de connaître nos règles de fonctionnement pour pouvoir vivre à nos côtés de façon équilibrée et sécurisée non seulement pour eux mais aussi pour leur entourage et la société. Or, pour leur faire comprendre notre mode de fonctionnement, il faut avant tout les comprendre et leur parler dans leur langage.<br><br>
+                        L'éducation canine consiste à apprendre les règles de conduite à un chien dans la vie quotidienne. Elle sert à rendre les chiens civiques, c'est-à-dire à les rendre aptes à vivre en société. En effet, les chiens sont des animaux de meute ayant leurs propres règles de fonctionnement, leur propre langage et leurs propres caractéristiques sociales. Une fois arrivés dans notre société, ils ont besoin de connaître nos règles de fonctionnement pour pouvoir vivre à nos côtés de façon équilibrée et sécurisée, non seulement pour eux mais aussi pour leur entourage. Or, pour leur faire comprendre notre mode de fonctionnement, il faut avant tout les comprendre et leur parler dans leur langage.<br><br>
 
-                        Il est donc fortement conseillé de faire appel à un éducateur canin pour effectuer l'éducation de son chien.<br><br>
+                        Il est donc fortement conseillé de faire appel à un éducateur canin pour l'éducation de son chien.<br><br>
 
-                        L'éducateur canin, spécialiste de l'éthologie et de la race canine, va faire le lien entre le langage du chien et celui de l'Homme. Il va ainsi expliquer et apprendre au maître à comprendre son chien et à communiquer avec lui. Le maître pourra ainsi, accompagné de l'éducateur canin, enseigner à son chien les règles de vie indispensables à ce que tout le monde, chien comme humain, trouve le bon équilibre. Puis l'éducateur canin forme et accompagne maître et chien à l'apprentissage des règles de base qui sont les ordres de base (assis, couché, pas bougé, etc …), la marche en laisse et le rappel.
+                        L'éducateur canin, spécialiste de l'éthologie et de la race canine, fait le lien entre le langage du chien et celui de l'humain. Il explique et apprend au maître à comprendre son chien et à communiquer avec lui. Le maître peut ainsi, accompagné de l'éducateur canin, enseigner à son chien les règles de vie indispensables à ce que tout le monde, chien comme humain, trouve le bon équilibre.
                     </p>
                 </div>
             </div>
@@ -249,26 +273,17 @@
 
                         Quand on parle de rééducation, on pense aux chiens adultes et notamment aux chiens de refuge, mais de nombreux jeunes chiens prennent de mauvaises habitudes très tôt et une rééducation est alors aussi nécessaire. Rééduquer un jeune chien est bien entendu plus facile ou rapide car les mauvaises habitudes ne sont pas ancrées depuis très longtemps, mais c'est tout de même une démarche de rééducation.<br><br>
 
-                        Dès lors que l'on voudra atténuer ou supprimer un mauvais comportement pour faire place à un nouveau comportement plus apprécié par les maîtres, il s'agit de rééducation.<br><br>
-
-                        Lorsque l'on rééduque un chien, il faut prendre en compte tout ce qu'il a vécu par le passé pour pouvoir anticiper d'éventuels blocages, traumatismes ou habitudes bien ancrées.
+                        Dès lors que l'on veut atténuer ou supprimer un mauvais comportement pour faire place à un nouveau comportement plus apprécié par les maîtres, il s'agit de rééducation.
                     </p>
                 </div>
             </div>
 
         </section>
-        
-        <!-- FINAL HERO -->
-        <section class="final-hero">
-            <h2>La Tribu Canine</h2>
-            <p>Votre éducateur comportementaliste canin à domicile</p>
-            <a href="tel:0612210744" class="btn-final">Appelez-moi</a>
-        </section>
 
         <!-- FOOTER -->
         <footer class="footer">
             <h3 class="footer-title">Contactez-moi</h3>
-            
+
             <div class="footer-contacts">
                 <a href="tel:0612210744" class="footer-contact">
                     📞 06 12 21 07 44
@@ -286,7 +301,7 @@
                 <a href="https://www.proxianimaux.fr">proxianimaux.fr</a>
             </div>
         </footer>
-
+    </main>
 
     <script src="animation.js"></script>
 </body>
