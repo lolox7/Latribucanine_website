@@ -24,7 +24,7 @@ document.addEventListener("DOMContentLoaded", () => {
 const faqQuestions = document.querySelectorAll(".faq-question");
 
 faqQuestions.forEach(question => {
-    
+
     // Quand on clique sur une question
     question.addEventListener("click", () => {
 
@@ -37,10 +37,35 @@ faqQuestions.forEach(question => {
         // Si déjà open : fermer
         if (answer.style.maxHeight) {
             answer.style.maxHeight = null;
-        } 
+        }
         // Sinon ouvrir (scrollHeight = hauteur réelle du contenu)
         else {
             answer.style.maxHeight = answer.scrollHeight + "px";
         }
+    });
+});
+
+// =======================
+// 📊 SUIVI GA4 : clics téléphone / mail / CTA de réservation
+// =======================
+document.addEventListener("DOMContentLoaded", () => {
+    if (typeof gtag !== "function") return;
+
+    document.querySelectorAll('a[href^="tel:"]').forEach(link => {
+        link.addEventListener("click", () => {
+            gtag('event', 'phone_click', { link_url: link.getAttribute('href') });
+        });
+    });
+
+    document.querySelectorAll('a[href^="mailto:"]').forEach(link => {
+        link.addEventListener("click", () => {
+            gtag('event', 'email_click', { link_url: link.getAttribute('href') });
+        });
+    });
+
+    document.querySelectorAll('a.btn--primary[href="contact.html"]').forEach(link => {
+        link.addEventListener("click", () => {
+            gtag('event', 'cta_reservation_click', { link_text: link.textContent.trim() });
+        });
     });
 });
