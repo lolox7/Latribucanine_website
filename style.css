@@ -210,11 +210,17 @@ section.visible {
 
 /* Carte générique (avis, cas, méthode…) */
 .card {
-  background-color: var(--bg-light);
+  background-color: var(--bg-card);
   border-radius: var(--radius);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
   padding: 1.8rem;
   text-align: left;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
 }
 
 /* CTA générique : bouton + téléphone en secondaire, réutilisé partout */
@@ -671,7 +677,6 @@ section.visible {
   color: #fff;
   padding: 40px 20px;
   text-align: center;
-  border-radius: 15px 15px 0 0;
   width: 100%;
   max-width: 100%;
   box-sizing: border-box;
@@ -743,6 +748,109 @@ section.visible {
     flex-direction: column;
     gap: 15px;
   }
+}
+
+/* ==========================================================================
+   ATTENTES CLIENTS (temoignages.html — P4.2)
+   ========================================================================== */
+
+.attentes {
+  background-color: #ffffff;
+}
+
+.attentes .intro {
+  max-width: 700px;
+  margin: 0 auto 2.5rem;
+}
+
+.attentes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.2rem;
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.attentes-grid .card {
+  text-align: center;
+}
+
+.attentes-grid blockquote {
+  margin: 0;
+  font-style: italic;
+  line-height: 1.6;
+  color: var(--text-dark);
+}
+
+.attentes .stat {
+  max-width: 700px;
+  margin: 2.5rem auto 0;
+  padding: 1.2rem 1.5rem;
+  background: rgba(212, 175, 55, 0.08);
+  border-left: 3px solid var(--color-accent);
+  border-radius: 0 var(--radius) var(--radius) 0;
+  text-align: left;
+}
+
+@media (max-width: 900px) {
+  .attentes-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ==========================================================================
+   FINAL HERO (bandeau CTA avant footer, présent sur les 7 pages)
+   ========================================================================== */
+
+.final-hero {
+  text-align: center;
+  padding: 48px var(--container-padding);
+  background: rgba(212, 175, 55, 0.08);
+}
+
+.final-hero h2,
+.final-hero h3 {
+  font-family: var(--font-heading);
+  color: var(--text-dark);
+  margin: 0 0 20px;
+  font-size: clamp(1.3rem, 3vw, 1.8rem);
+}
+
+.final-hero p {
+  margin: 0 0 20px;
+  color: var(--text-muted);
+}
+
+.btn-final {
+  display: inline-block;
+  padding: 12px 28px;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  color: var(--text-light);
+  background: linear-gradient(180deg, var(--color-primary), var(--color-primary-dark));
+  box-shadow: 0 6px 18px rgba(42, 127, 98, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-final:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(42, 127, 98, 0.3);
+}
+
+/* ==========================================================================
+   LIENS EN TEXTE (bio, citations de source, renvois internes)
+   ========================================================================== */
+
+.link-inline {
+  color: var(--color-primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.link-inline:hover {
+  color: var(--color-primary-dark);
 }
 
 /* ==========================================================================
@@ -843,6 +951,38 @@ section.visible {
   }
 }
 
+.section-chiot,
+.section-chiot-travail {
+  padding: 40px var(--container-padding);
+}
+
+.section-chiot .container,
+.section-chiot-travail .container {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+/* .service-card porte aussi la classe .card (bg/radius/ombre/hover génériques) */
+.services-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 1.5rem;
+  margin: 2rem 0;
+}
+
+.service-card h3 {
+  margin-top: 0;
+  color: var(--text-dark);
+  font-size: 1.2rem;
+}
+
+.service-card p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  margin: 0;
+}
+
 .chiot-explications {
   max-width: 900px;
   margin: 3rem auto;
@@ -905,32 +1045,30 @@ section.visible {
   padding: 0.8rem 1.8rem;
 }
 
-#troubles {
+.troubles-grid {
   list-style: none;
   padding: 0;
-  max-width: 600px;
   margin: 30px auto;
-  font-family: var(--font-text, 'Montserrat', sans-serif);
-  line-height: 1.8;
-  font-size: 1.5em;
-  font-weight: 700;
+  max-width: 700px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.8rem;
+  text-align: left;
 }
 
-#troubles li {
-  position: relative;
-  padding-left: 25px;
-  margin-bottom: 12px;
-  font-size: 1rem;
-  color: #333;
+.troubles-grid li {
+  background: var(--bg-light);
+  border-radius: var(--radius);
+  padding: 0.9rem 1.2rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
 }
 
-#troubles li::before {
-  content: "🐾";
-  position: absolute;
-  left: 0;
-  top: 0;
-  font-size: 1.2rem;
-  color: var(--color-primary, #b34a2f);
+@media (max-width: 600px) {
+  .troubles-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 .behavior-section {
@@ -960,17 +1098,19 @@ section.visible {
 .behavior-section .btn-learn-more {
   display: inline-block;
   margin-top: 20px;
-  padding: 12px 25px;
-  background-color: #ff6b6b;
-  color: white;
+  padding: 12px 28px;
+  background: linear-gradient(180deg, var(--color-primary), var(--color-primary-dark));
+  color: #fff;
   text-decoration: none;
-  font-weight: bold;
-  border-radius: 8px;
-  transition: background-color 0.3s ease;
+  font-weight: 700;
+  border-radius: 50px;
+  box-shadow: 0 6px 18px rgba(42, 127, 98, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .behavior-section .btn-learn-more:hover {
-  background-color: #ff4b4b;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(42, 127, 98, 0.3);
 }
 
 @media (max-width: 768px) {
@@ -1122,6 +1262,7 @@ section.visible {
 
 .contact-buttons {
   display: flex;
+  justify-content: center;
   gap: 15px;
   flex-wrap: wrap;
   margin: 15px 0;
@@ -1130,18 +1271,19 @@ section.visible {
 .btn-contact {
   display: inline-block;
   text-align: center;
-  padding: 12px 20px;
-  background-color: #ff8c42;
-  color: white;
+  padding: 12px 24px;
+  background: linear-gradient(180deg, var(--color-primary), var(--color-primary-dark));
+  color: #fff;
   font-weight: 600;
   text-decoration: none;
-  border-radius: 8px;
-  transition: background-color 0.3s ease, transform 0.2s ease;
+  border-radius: 50px;
+  box-shadow: 0 6px 18px rgba(42, 127, 98, 0.25);
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
 }
 
 .btn-contact:hover {
-  background-color: #e5772a;
   transform: translateY(-2px);
+  box-shadow: 0 10px 24px rgba(42, 127, 98, 0.3);
 }
 
 .contact-hours ul {
