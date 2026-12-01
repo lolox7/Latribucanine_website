@@ -1362,3 +1362,69 @@ section.visible {
     text-align: center;
   }
 }
+
+/* ==========================================================================
+   CARROUSEL D'AVIS (page témoignages) : 3 cartes visibles, 1 sous 900px
+   ========================================================================== */
+
+.carrousel {
+  max-width: var(--max-width);
+  margin: 0 auto;
+}
+
+.preuve .avis-container--carrousel {
+  display: flex;
+  align-items: flex-start;         /* chaque carte garde la hauteur de son texte */
+  gap: 1.5rem;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+  padding: 12px 0 32px;           /* place pour l'ombre et le survol des cartes */
+}
+
+.preuve .avis-container--carrousel::-webkit-scrollbar {
+  display: none;
+}
+
+.preuve .avis-container--carrousel > .avis {
+  flex: 0 0 calc((100% - 3rem) / 3);
+  scroll-snap-align: start;
+}
+
+.carrousel-nav {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.carrousel-btn {
+  width: 44px;
+  height: 44px;
+  border: 2px solid var(--color-primary);
+  border-radius: 50%;
+  background: var(--bg-card);
+  color: var(--color-primary);
+  font-size: 1.6rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.carrousel-btn:hover,
+.carrousel-btn:focus-visible {
+  background: var(--color-primary);
+  color: var(--text-light);
+}
+
+@media (max-width: 900px) {
+  .preuve .avis-container--carrousel > .avis {
+    flex-basis: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .preuve .avis-container--carrousel {
+    scroll-behavior: auto;
+  }
+}

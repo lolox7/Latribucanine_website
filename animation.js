@@ -69,3 +69,61 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 });
+
+// =======================
+// 📌 CARROUSEL D'AVIS
+// =======================
+// Défile d'une carte toutes les 5 s, revient au début après la dernière.
+// Pause au survol, au focus clavier, onglet caché, et après un geste de l'utilisateur.
+// Pas de défilement auto si l'utilisateur a demandé moins d'animations.
+document.querySelectorAll("[data-carrousel]").forEach(carrousel => {
+    const piste = carrousel.querySelector(".avis-container--carrousel");
+    const prec = carrousel.querySelector("[data-carrousel-prev]");
+    const suiv = carrousel.querySelector("[data-carrousel-next]");
+    if (!piste) return;
+
+    const DELAI = 5000;
+    const animReduite = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let minuteur = null;
+    let enPause = false;
+
+    // Largeur d'un pas = largeur d'une carte + écart
+    const pas = () => {
+        const carte = piste.querySelector(".avis");
+        const ecart = parseFloat(getComputedStyle(piste).columnGap) || 0;
+        return carte ? carte.offsetWidth + ecart : piste.clientWidth;
+    };
+    const finAtteinte = () => piste.scrollLeft + piste.clientWidth >= piste.scrollWidth - 5;
+
+    const avancer = () => {
+        if (finAtteinte()) piste.scrollTo({ left: 0 });
+        else piste.scrollBy({ left: pas() });
+    };
+    const reculer = () => {
+        if (piste.scrollLeft <= 5) piste.scrollTo({ left: piste.scrollWidth });
+        else piste.scrollBy({ left: -pas() });
+    };
+
+    const arreter = () => { clearInterval(minuteur); minuteur = null; };
+    const demarrer = () => {
+        arreter();
+        if (!animReduite && !enPause && !document.hidden) minuteur = setInterval(avancer, DELAI);
+    };
+
+    suiv?.addEventListener("click", () => { avancer(); demarrer(); });
+    prec?.addEventListener("click", () => { reculer(); demarrer(); });
+
+    carrousel.addEventListener("mouseenter", () => { enPause = true; arreter(); });
+    carrousel.addEventListener("mouseleave", () => { enPause = false; demarrer(); });
+    carrousel.addEventListener("focusin", () => { enPause = true; arreter(); });
+    carrousel.addEventListener("focusout", () => { enPause = false; demarrer(); });
+    piste.addEventListener("touchstart", arreter, { passive: true });
+    piste.addEventListener("touchend", demarrer, { passive: true });
+    piste.addEventListener("keydown", e => {
+        if (e.key === "ArrowRight") { e.preventDefault(); avancer(); }
+        if (e.key === "ArrowLeft") { e.preventDefault(); reculer(); }
+    });
+    document.addEventListener("visibilitychange", () => document.hidden ? arreter() : demarrer());
+
+    demarrer();
+});
